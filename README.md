@@ -14,3 +14,9 @@ pip install -r requirements.txt
 python main.py
 ```
 # Updated: 2025-10-07 02:41 - Optimizes database queries
+
+## Changes - 2025-10-07
+
+- Adds comprehensive error handling
+- Minor bug fixes and improvements
+- Updated dependencies
